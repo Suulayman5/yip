@@ -9,12 +9,10 @@ npm-debug.*
 *.mobileprovision
 *.orig.*
 web-build/
+.env
+*.env
 
 
-
-
-ios
-android
 
 # macOS
 .DS_Store

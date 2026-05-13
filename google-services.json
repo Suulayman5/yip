@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "85410338118",
+    "project_id": "yiponline-ce541",
+    "storage_bucket": "yiponline-ce541.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:85410338118:android:7a4fabc79934f842f30147",
+        "android_client_info": {
+          "package_name": "com.miniStock.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "85410338118-7gi0p4d92ls5f04djemu5jhdq7l3qtqn.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.miniStock.app",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "85410338118-llbhdjj4ma44pvbdqhodnrvl6hlkrcuj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqzG0WhhHeeWL2ze4uHjeNHIjelNN2C04"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "85410338118-llbhdjj4ma44pvbdqhodnrvl6hlkrcuj.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "85410338118-e7lmtl5if9n1656fav9jum4qp9e12kqo.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.miniStock.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
